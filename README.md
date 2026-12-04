@@ -69,7 +69,7 @@ Código sob licença MIT. Conteúdo educacional © ARCKHÉ AI.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/cursos/248-formacao-webmcp-3-integrator/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-3-integrator/)
 <!-- /arckhe-backlink:v1 -->
